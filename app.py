@@ -27,7 +27,7 @@ st_autorefresh(interval=REFRESH_SECONDS * 1000, key="refresh")
 #
 # All holdings below: portfolio statements as on September 30, 2026
 # (equity holdings only; "% to Net Assets"), except Motilal Oswal which
-# is as on October 31, 2026. Cash/TREPS/T-bills/
+# is as on November 30, 2026. Cash/TREPS/T-bills/
 # receivables, REITs/InvITs, unlisted names, and 0.00% / "^" lines are
 # excluded. Names whose NSE ticker could not be confidently resolved
 # are listed in the comment above each fund and omitted.
@@ -37,7 +37,7 @@ funds = {
     # HSBC Midcap Fund - 30-Sep-2026. 0.00% lines omitted (Eternal, Biocon,
     # Schaeffler, Billionbrains, Abbott, Gabriel, NTPC Green).
     "HSBC Midcap Fund": {
-        "nav": 550.19,
+        "nav": 550.83,
         "holdings": {
             "LENSKART.NS": 5.08, "MEESHO.NS": 5.04, "FEDERALBNK.NS": 3.90,
             "CPPLUS.NS": 3.64, "PIRAMALFIN.NS": 3.56, "NYKAA.NS": 3.38,
@@ -67,7 +67,7 @@ funds = {
     # ICICI Prudential Mid Cap Fund - 30-Sep-2026. CRISIL and GSPL India
     # Transco are "^" (<0.01%) and omitted.
     "ICICI Midcap Fund": {
-        "nav": 386.87,
+        "nav": 386.69,
         "holdings": {
             "APARINDS.NS": 5.98, "HINDPETRO.NS": 5.43, "MCX.NS": 5.43,
             "JINDALSTEL.NS": 3.97, "APLAPOLLO.NS": 3.95, "BSE.NS": 3.93,
@@ -105,7 +105,7 @@ funds = {
     # NEW tickers worth a quick check: WELCORP, NTPCGREEN, SCHNEIDER,
     # URBANCO, ABSLAMC.
     "Edelweiss Mid Cap Fund": {
-        "nav": 129.48,
+        "nav": 129.35,
         "holdings": {
             "FEDERALBNK.NS": 3.06, "MCX.NS": 2.70, "SOLARINDS.NS": 2.09,
             "CUB.NS": 2.02, "PERSISTENT.NS": 1.99, "COFORGE.NS": 1.98,
@@ -148,7 +148,7 @@ funds = {
     # HDFC Mid Cap Fund - 30-Sep-2026 ("% to NAV"). The two SKF India lines
     # (0.64 Industrial + 0.35) are combined into SKFINDIA.NS (0.99).
     "HDFC Mid Cap Fund": {
-        "nav": 234.40,
+        "nav": 234.93,
         "holdings": {
             "FEDERALBNK.NS": 3.98, "AUBANK.NS": 3.94, "MFSL.NS": 3.52,
             "IPCALAB.NS": 3.43, "GLENMARK.NS": 3.07, "BALKRISIND.NS": 2.98,
@@ -182,7 +182,7 @@ funds = {
     # Invesco India Midcap Fund - 30-Sep-2026. Omitted (unlisted):
     # Manipal Health Enterprises (4.44%), National Stock Exchange of India (0.12%).
     "Invesco India Midcap Fund": {
-        "nav": 259.57,
+        "nav": 260.08,
         "holdings": {
             "PRESTIGE.NS": 7.33, "MAXHEALTH.NS": 7.21, "MEESHO.NS": 5.42,
             "FEDERALBNK.NS": 5.37, "ETERNAL.NS": 4.14, "MEDANTA.NS": 3.97,
@@ -201,43 +201,42 @@ funds = {
         }
     },
 
-    # Motilal Oswal Midcap Fund - 31-Oct-2026 ("% to Net Assets", equity only).
-    # TREPS (4.39%) and net receivables (0.40%) excluded.
-    # NEW vs September: MEESHO. All 31 listed holdings carried over below.
+    # Motilal Oswal Midcap Fund - 30-Nov-2026 ("% to Net Assets", equity only).
+    # TREPS (4.52%) and net receivables (0.32%) excluded.
+    # EXITED vs October: PWL. All 30 listed holdings carried over below.
     "Motilal Oswal Midcap Fund": {
-        "nav": 123.80,   # statement has no per-unit NAV -- swap in latest NAV
+        "nav": 124.10,   # statement has no per-unit NAV -- swap in latest NAV
         "holdings": {
-            "PAYTM.NS": 8.54,        # One 97 Communications Limited
-            "ETERNAL.NS": 7.32,      # Eternal Limited
-            "KALYANKJIL.NS": 7.29,   # Kalyan Jewellers India Limited
-            "COFORGE.NS": 6.44,      # Coforge Limited
-            "PERSISTENT.NS": 5.15,   # Persistent Systems Ltd
-            "ABCAPITAL.NS": 4.57,    # Aditya Birla Capital Limited
-            "STLTECH.NS": 4.04,      # Sterlite Technologies Limited
-            "GROWW.NS": 3.90,        # Billionbrains Garage Ventures Ltd (Groww)
-            "MCX.NS": 3.67,          # Multi Commodity Exchange of India Limited
-            "KEI.NS": 3.66,          # KEI Industries Limited
-            "SHRIRAMFIN.NS": 3.07,   # Shriram Finance Limited
-            "LENSKART.NS": 3.06,     # Lenskart Solutions Limited
-            "DIXON.NS": 2.92,        # Dixon Technologies (India) Limited
-            "BHARTIHEXA.NS": 2.60,   # Bharti Hexacom Limited
-            "MOTHERSON.NS": 2.34,    # Samvardhana Motherson International Limited
-            "PRESTIGE.NS": 2.29,     # Prestige Estates Projects Limited
-            "BSE.NS": 2.28,          # BSE Limited
-            "ICICIAMC.NS": 2.28,     # ICICI Prudential Asset Management Company Limited
-            "TIINDIA.NS": 2.20,      # Tube Investments Of India Limited
-            "IDFCFIRSTB.NS": 2.15,   # IDFC First Bank Limited
-            "PREMIERENE.NS": 2.10,   # Premier Energies Limited
+            "PAYTM.NS": 8.62,        # One 97 Communications Limited
+            "KALYANKJIL.NS": 8.47,   # Kalyan Jewellers India Limited
+            "ETERNAL.NS": 7.29,      # Eternal Limited
+            "COFORGE.NS": 5.70,      # Coforge Limited
+            "ABCAPITAL.NS": 4.74,    # Aditya Birla Capital Limited
+            "MCX.NS": 4.23,          # Multi Commodity Exchange of India Limited
+            "PERSISTENT.NS": 4.20,   # Persistent Systems Ltd
+            "GROWW.NS": 4.15,        # Billionbrains Garage Ventures Ltd (Groww)
+            "KEI.NS": 3.33,          # KEI Industries Limited
+            "SHRIRAMFIN.NS": 3.28,   # Shriram Finance Limited
+            "DIXON.NS": 3.11,        # Dixon Technologies (India) Limited
+            "STLTECH.NS": 3.08,      # Sterlite Technologies Limited
+            "LENSKART.NS": 2.97,     # Lenskart Solutions Limited
+            "PRESTIGE.NS": 2.67,     # Prestige Estates Projects Limited
+            "MOTHERSON.NS": 2.47,    # Samvardhana Motherson International Limited
+            "BSE.NS": 2.41,          # BSE Limited
+            "IDFCFIRSTB.NS": 2.38,   # IDFC First Bank Limited
+            "ICICIAMC.NS": 2.25,     # ICICI Prudential Asset Management Company Limited
+            "BHARTIHEXA.NS": 2.21,   # Bharti Hexacom Limited
+            "TIINDIA.NS": 2.18,      # Tube Investments Of India Limited
             "BEL.NS": 1.92,          # Bharat Electronics Limited
-            "INDIGO.NS": 1.74,       # InterGlobe Aviation Limited
-            "SUZLON.NS": 1.71,       # Suzlon Energy Limited
-            "POLICYBZR.NS": 1.64,    # PB Fintech Limited
-            "LTF.NS": 1.56,          # L&T Finance Limited
-            "WAAREEENER.NS": 1.50,   # Waaree Energies Limited
-            "MAXHEALTH.NS": 1.24,    # Max Healthcare Institute Limited
-            "ADANIENT.NS": 0.79,     # Adani Enterprises Limited
-            "MEESHO.NS": 0.69,       # Meesho Ltd (new this month)
-            "PWL.NS": 0.55,          # PhysicsWallah Limited
+            "PREMIERENE.NS": 1.88,   # Premier Energies Limited
+            "INDIGO.NS": 1.81,       # InterGlobe Aviation Limited
+            "POLICYBZR.NS": 1.69,    # PB Fintech Limited
+            "SUZLON.NS": 1.66,       # Suzlon Energy Limited
+            "LTF.NS": 1.59,          # L&T Finance Limited
+            "WAAREEENER.NS": 1.42,   # Waaree Energies Limited
+            "MAXHEALTH.NS": 1.38,    # Max Healthcare Institute Limited
+            "MEESHO.NS": 1.35,       # Meesho Ltd
+            "ADANIENT.NS": 0.72,     # Adani Enterprises Limited
         }
     },
 
@@ -251,7 +250,7 @@ funds = {
     # (0.11), Indiqube Spaces (0.10), Orkla India (0.08), EMA Partners (0.04).
     # Blue Star is 0.00% and omitted.
     "WhiteOak Capital Midcap Fund": {
-        "nav": 23.96,
+        "nav": 24.03,
         "holdings": {
             "BHARTIHEXA.NS": 2.78, "COFORGE.NS": 2.73, "FEDERALBNK.NS": 2.50,
             "MFSL.NS": 2.48, "LAURUSLABS.NS": 2.20, "MOTILALOFS.NS": 2.05,
