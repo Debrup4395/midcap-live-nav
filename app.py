@@ -691,6 +691,20 @@ current_time = now_india.strftime("%d-%m-%Y %I:%M:%S %p")
 
 st.write(f"Last Updated: {current_time}")
 
+col_r1, col_r2, _ = st.columns([1, 1, 6])
+
+with col_r1:
+    if st.button("🔄 Refresh", use_container_width=True):
+        st.cache_data.clear()
+        st.rerun()
+
+with col_r2:
+    if st.button("🧹 Clear Cache", use_container_width=True):
+        st.cache_data.clear()
+        for k in ["last_good_quotes", "nse_session"]:
+            st.session_state.pop(k, None)
+        st.rerun()
+
 # =========================
 # NAV CALCULATION
 # =========================
